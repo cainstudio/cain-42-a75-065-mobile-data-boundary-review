@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-065",
+ "product": "Mobile Data Boundary Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "PROPOSED",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-065, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "e2d1d0d84556e5ec5512e0786027c7200691ae2f3083b710104978f45b998a42",
+   "bytes": 18527
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "8f6a48fd25fc502d16aea00da2f4717e56fa70b70151ad8c54b7f80e8b005ed8",
+   "bytes": 746
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "27f6a82f89db053103baf92865770f4d5ab57b4334d40fa01215179374f8f402",
+   "bytes": 2512
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "69e067a91281530f8929a0c285c05a33f5132d72267e6830b902dfadc8808fb6",
+   "bytes": 556
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "b6097dfa8ba98aeee9ea345e6b37bef442b8b8a04b5f9b668634cc45391164bc",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "a9c888020975a0fcc253f47b2525004836ddc7f8b83f8c4af224080a4bb8d496",
+   "bytes": 1182
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "f84d2f16be9a3c58ffb58601c9a8c006993eed4adb4ccefe9e2e34f1dd32b4e4",
+   "bytes": 12786
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "35262988c811c88ff3218d6a6ae32f9d31c0f915b3eb24e546148cd2d509b2d6",
+   "bytes": 13298
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
